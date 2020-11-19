@@ -17,7 +17,7 @@ pom.xml
 ```xml
 <dependency>
   <groupId>com.github.cla9</groupId>
-  <artifactId>excel-parser-spring-boot-autoconfigure</artifactId>
+  <artifactId>excel-parser-spring-boot-starter</artifactId>
   <version>1.0.0</version>
 </dependency>
 ```
