@@ -59,3 +59,13 @@ public class AppConfig {
 
 반면, 유효성 검증을 통과하고 Entity에 @ExcelMetaCachePut Annotation이 존재한다면, Parsing 트리를 만드는 과정에서 생성된 Metadata를 Cache에 등록합니다.
 Cache에 등록된 Metadata는 [이전 문서](https://github.com/cla9/excel-parser-spring-boot-starter/wiki/Overview_Excel-Parser-%EA%B5%AC%EC%A1%B0)에서 설명하였듯이, Excel Parsing 요청이 왔을 때 이를 활용합니다.
+
+<br />
+
+만약 Spring Boot 기동시에, 이러한 Entity 유효성 검사를 진행하고 싶지 않다면, application.properties 파일에서 옵션을 통해 해제할 수 있습니다.
+
+<br />
+
+```java
+excel.entity.validation.enabled=false
+```
