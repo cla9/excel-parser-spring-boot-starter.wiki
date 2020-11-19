@@ -63,7 +63,7 @@ API가 호출되면, ReaderFactory는 @ExcelBody Annotation에 지정된 처리 
 
 
 Metadata를 기준으로 Reader는 데이터 Parsing 작업을 수행하며, 1개의 Row씩 사용자가 지정한 Entity 클래스 생성 및 주입합니다.
-이 작업은 EntityInstantiator가 담당하며, JSR-303 Bean Validation을 수행하여, 검증 Validator Annotation이 지정되어 있으면 유효성 검증을 진행합니다.
+이 작업은 EntityInstantiator가 담당하며, JSR-303 Bean Validation 관련 Annotation이 존재하면 유효성 검증을 진행합니다.
 
 ```java
 public class ExceptionRow<T> {
