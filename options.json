@@ -8,8 +8,13 @@
     "exclude": [],
     "order": [
       "Overview.md",
+      "Overview_DOM과-SAX-처리-방식.md",
+      "Overview_Excel-Parser-구조.md",
       "Getting-Started.md",
-      "Excel-Parser-Feature.md"
+      "Getting-Started_Library-기본-설정.md",
+      "Getting-Started_API-호출-방법.md",
+      "Excel-Parser-Feature.md",
+      "Tuning.md"
     ]
   },
   "separator": "_",
