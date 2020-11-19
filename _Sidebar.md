@@ -3,6 +3,8 @@
     * [DOM과 SAX 처리 방식](./Overview_DOM과-SAX-처리-방식)
     * [Excel Parser 구조](./Overview_Excel-Parser-구조)
   * [Getting Started](./Getting-Started)
+    * [API 호출 방법](./Getting-Started_API-호출-방법)
+    * [Library 기본 설정](./Getting-Started_Library-기본-설정)
   * [Excel Parser Feature](./Excel-Parser-Feature)
   * [Tuning](./Tuning)
 
