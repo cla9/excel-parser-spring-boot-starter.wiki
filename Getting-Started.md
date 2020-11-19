@@ -1,1 +1,1 @@
-미작성
+Getting Started
