@@ -78,13 +78,37 @@ Header가 여러줄에 걸쳐 표현되었을 경우, 사용되는 속성입니�
 
 비순차 데이터 Parsing 전략을 사용할 때, Entity 내 Header 및 index 번호를 취합한 결과와 실제 파일의 Header 정보를 읽고난 다음 이를 비교하여, 지정된 Property로 데이터를 주입합니다. 만약 Excel file Header 명이 다국어를 지원해야하는 경우나 Header 명을 DB에서 코드로써 관리하는 경우 변환 작업이 필요할 수 있습니다. 이때 messageSource를 사용하여 다국어 처리 및 코드 변환처리가 가능합니다.
 
+<br />
+
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/30213675/99795231-c7001380-2b6e-11eb-81eb-d47712ce9c27.png" />
+  <img src="https://user-images.githubusercontent.com/30213675/99795912-ed727e80-2b6f-11eb-9468-91b8d978d74f.png" />
 </p>
 
 <br />
 
 ```java
+@ExcelBody(dataRowPos = 2, messageSource = PersonMessageConverter.class)
+public class Person {
+    @ExcelColumn(headerName = "CODE01")
+    private String name;
+
+    @ExcelColumn(headerName = "CODE02")
+    private String sex;
+
+    @ExcelColumn(headerName = "CODE03")
+    private Integer age;
+}
+
+
+@Repository
+public class PersonMessageConverter implements ExcelMessageRepository {
+    //Your Code
+    @Override
+    public String getMessage(String code) {
+        //Your code
+        return code;
+    }
+}
 
 ```
 
