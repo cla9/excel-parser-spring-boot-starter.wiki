@@ -14,11 +14,11 @@ public class BaseAuditEntity {
     @ExcelColumn(headerName = "생성자", index = 1)
     private String creator;
     @ExcelColumn(headerName = "생성일자", index = 2)
-    private Date createdAt;
+    private String createdAt;
     @ExcelColumn(headerName = "수정자", index = 3)
     private String updater;
     @ExcelColumn(headerName = "수정일자", index = 4)
-    private Date updatedAt;
+    private String updatedAt;
 }
 ```
 <br />
