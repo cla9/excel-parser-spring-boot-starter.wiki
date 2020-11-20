@@ -7,20 +7,11 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Overview.md",
-      "Overview_DOM과-SAX-처리-방식.md",
-      "Overview_Excel-Parser-구조.md",
-      "Getting-Started.md",
-      "Getting-Started_Library-기본-설정.md",
-      "Getting-Started_API-호출-방법.md",
-      "Excel-Parser-Feature.md",
-      "Excel-Parser-Feature_@ExcelBody.md",
-      "Excel-Parser-Feature_데이터-순차-Parsing-전략.md",
-      "Excel-Parser-Feature_데이터-비순차-Parsing-전략.md",
-      "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelEmbedded.md",
-      "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@Merge.md",
-      "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumnOverrides.md",
-      "Tuning.md"
+      "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumn.md",
+      null,
+      "Tuning.md",
+      "Tuning_Merge-성능-개선.md",
+      "Tuning_pre-validation.md"
     ]
   },
   "separator": "_",
