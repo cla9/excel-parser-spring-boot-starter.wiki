@@ -59,3 +59,7 @@ public class Person extends BaseAuditEntity{
 }
 ```
 
+## 동작원리
+
+__@ExcelColumn__, __@Merge__, __@ExcelEmbedded__ Annotation이 포함되어있으면, Reader는 Parsing 작업시에 비순차 방법으로 진행합니다.
+이때 내부적으로 Excel 파일 헤더 영역을 Parsing하는 과정에서 실제 Header명이 위치한 데이터 Column 위치와 @ExcelColumn에 기입한 Header 명을 비교하여 일치하는 Property에 값이 주입됩니다.
