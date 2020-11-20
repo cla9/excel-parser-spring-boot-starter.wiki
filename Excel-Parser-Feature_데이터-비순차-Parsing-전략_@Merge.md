@@ -1,6 +1,8 @@
 __@Merge__ Annotation은 비순차 Parsing 방법에서 Merge Cell 정보를 표현하기 위해 사용됩니다.
 가령 아래와 같이 Header 정보가 여러 줄에 표현되어있고, 중간에 Merge Cell이 존재한다면, 이를 표현하기 위해 사용됩니다.
 
+<br />
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/30213675/99800509-d041ae00-2b77-11eb-9e22-2a2f0e445b84.png" />
 </p>
