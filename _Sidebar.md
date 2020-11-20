@@ -1,17 +1,16 @@
-  * [Home](./Home)
-  * [Overview](./Overview)
-    * [Excel Parser 구조](./Overview_Excel-Parser-구조)
+  * Overview
     * [DOM과 SAX 처리 방식](./Overview_DOM과-SAX-처리-방식)
-  * [Getting Started](./Getting-Started)
+    * [Excel Parser 구조](./Overview_Excel-Parser-구조)
+  * Getting Started
     * [Library 기본 설정](./Getting-Started_Library-기본-설정)
     * [API 호출 방법](./Getting-Started_API-호출-방법)
-  * [Excel Parser Feature](./Excel-Parser-Feature)
+  * Excel Parser Feature
     * [@ExcelBody](./Excel-Parser-Feature_@ExcelBody)
     * [데이터 순차 Parsing 전략](./Excel-Parser-Feature_데이터-순차-Parsing-전략)
     * 데이터 비순차 Parsing 전략
       * [@ExcelColumn](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumn)
-      * [@Merge](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@Merge)
       * [@ExcelEmbedded](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelEmbedded)
+      * [@Merge](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@Merge)
       * [@ExcelColumnOverrides](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumnOverrides)
   * [Tuning](./Tuning)
 
