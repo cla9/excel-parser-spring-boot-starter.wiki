@@ -1,4 +1,4 @@
-@ExcelBody를 제외하고, @ExcelColumn, @Merge, @ExcelEmbedded 중 어떠한 Annotation도 작성되지 않는다면, 사용되는 기본 전략입니다.
+__@ExcelBody__를 제외하고, __@ExcelColumn__, __@Merge__, __@ExcelEmbedded__ 중 어떠한 Annotation도 작성되지 않는다면, 사용되는 기본 전략입니다.
 즉 파일내 모든 컬럼 데이터를 순차적으로 Parsing하여 지정된 Entitiy Property에 순차적으로 주입합니다.
 
 가령 아래와 같은 Sample 파일과, 이를 담을 Entity가 있다고 가정하겠습니다.
