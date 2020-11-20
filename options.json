@@ -14,7 +14,9 @@
       "Getting-Started_Library-기본-설정.md",
       "Getting-Started_API-호출-방법.md",
       "Excel-Parser-Feature.md",
-      "Tuning.md"
+      "Excel-Parser-Feature_@ExcelBody.md",
+      "Excel-Parser-Feature_데이터-순차-Parsing-전략.md",
+      "Excel-Parser-Feature_데이터-비순차-Parsing-전략.md"
     ]
   },
   "separator": "_",
