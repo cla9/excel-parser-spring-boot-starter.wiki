@@ -59,6 +59,8 @@ public class Person extends BaseAuditEntity{
 }
 ```
 
+<br />
+
 ## 동작원리
 
 __@ExcelColumn__, __@Merge__, __@ExcelEmbedded__ Annotation이 포함되어있으면, Reader는 Parsing 작업시에 비순차 방법으로 진행합니다.
