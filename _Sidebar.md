@@ -9,8 +9,10 @@
     * [@ExcelBody](./Excel-Parser-Feature_@ExcelBody)
     * [데이터 순차 Parsing 전략](./Excel-Parser-Feature_데이터-순차-Parsing-전략)
     * [데이터 비순차 Parsing 전략](./Excel-Parser-Feature_데이터-비순차-Parsing-전략)
+      * [@ExcelEmbedded](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelEmbedded)
+      * [@Merge](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@Merge)
+      * [@ExcelColumnOverrides](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumnOverrides)
   * [Tuning](./Tuning)
-    * [@ExcelMetaCachePut](./Tuning_@ExcelMetaCachePut)
     * [Merge 성능 개선](./Tuning_Merge-성능-개선)
     * [pre validation](./Tuning_pre-validation)
 
