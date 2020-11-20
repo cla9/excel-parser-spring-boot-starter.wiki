@@ -19,7 +19,7 @@ public @interface ExcelColumn {
 Excel 파일 Header명을 입력합니다. 필수 항목으로 Parsing 작업 시에, 해당 Header 명과 동일한 열에 위치한 데이터가 주입됩니다.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/30213675/99798347-37f5fa00-2b74-11eb-9676-405ab90a6754.png" />
+  <img src="https://user-images.githubusercontent.com/30213675/99798784-ed28b200-2b74-11eb-9b04-cd0d3ca0ad70.png" />
 </p>
 
 <br />
