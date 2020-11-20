@@ -39,9 +39,9 @@ public class Address {
 ```java
 public class BaseAuditEntity {
     private String creator;
-    private Date createdAt;
+    private String createdAt;
     private String updater;
-    private Date updatedAt;
+    private String updatedAt;
 }
 ```
 
