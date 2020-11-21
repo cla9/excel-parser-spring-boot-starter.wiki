@@ -23,7 +23,7 @@ __@ExcelEmbedded__ Annotation은 비순차 Parsing을 수행함에 있어, JPA�
 public class Person extends BaseAuditEntity{
     @ExcelColumn(headerName = "이름")
     private String name;
-    private String sex;
+    private String gender;
 
     @ExcelColumn(headerName = "나이")
     private Integer age;
