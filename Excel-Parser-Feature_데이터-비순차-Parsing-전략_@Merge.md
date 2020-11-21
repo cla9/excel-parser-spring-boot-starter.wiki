@@ -37,7 +37,7 @@ public class Phone {
 
 <br />
 
-비순차 방식을 사용하는 경우 __@ExcelBody__에 headerRowRange가 입력되지 않으면, @Merge Annotation 기준으로 Header Row 범위가 결정됩니다. 가령 위 예시의 경우에는 __@Merge__ Annotation이 1단계만 적용되어있으므로, 내부적으로 headerRowRange의 범위는 2로 측정됩니다.
+비순차 방식을 사용하는 경우 __@ExcelBody__ Annotation에 headerRowRange가 입력되지 않으면, @Merge Annotation 기준으로 Header Row 범위가 결정됩니다. 가령 위 예시의 경우에는 __@Merge__ Annotation이 1단계만 적용되어있으므로, 내부적으로 headerRowRange의 범위는 2로 측정됩니다.
 따라서, heaer 끝이 data 시작 이치 바로 직전에 존재한다면, headerRowRange 값을 입력하지 않아도 자동으로 계산됩니다.
 
 <br />
