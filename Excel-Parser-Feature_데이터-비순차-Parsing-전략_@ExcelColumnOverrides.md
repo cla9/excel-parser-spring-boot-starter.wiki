@@ -11,14 +11,16 @@ __@ExcelEmbedded, @Merge 타입 객체내 선언된 __@ExcelColumn__ 이나 상�
 
 ```java
 public class BaseAuditEntity {
-    @ExcelColumn(headerName = "생성자", index = 1)
+    @ExcelColumn(headerName = "생성자")
     private String creator;
-    @ExcelColumn(headerName = "생성일자", index = 2)
-    private String createdAt;
-    @ExcelColumn(headerName = "수정자", index = 3)
+    @ExcelColumn(headerName = "생성일자")
+    @DateTimeFormat(pattern = "yyyyMMdd")
+    private LocalDate createdAt;
+    @ExcelColumn(headerName = "수정자")
     private String updater;
-    @ExcelColumn(headerName = "수정일자", index = 4)
-    private String updatedAt;
+    @ExcelColumn(headerName = "수정일자")
+    @DateTimeFormat(pattern = "yyyyMMdd")
+    private LocalDate updatedAt;
 }
 ```
 <br />
