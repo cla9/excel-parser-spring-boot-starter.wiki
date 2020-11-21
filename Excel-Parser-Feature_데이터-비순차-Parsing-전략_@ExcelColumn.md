@@ -29,7 +29,7 @@ Excel 파일 Header명을 입력합니다. 필수 항목으로 Parsing 작업 �
 public class Person extends BaseAuditEntity{
     @ExcelColumn(headerName = "이름")
     private String name;
-    private String sex;
+    private String gender;
 
     @ExcelColumn(headerName = "나이")
     private Integer age;
@@ -53,7 +53,7 @@ Excel 파일내의 Header 위치를 입력합니다.
 public class Person extends BaseAuditEntity{
     @ExcelColumn(headerName = "이름", index = 1)
     private String name;
-    private String sex;
+    private String gender;
 
     @ExcelColumn(headerName = "나이", index = 3)
     private Integer age;
