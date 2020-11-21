@@ -14,8 +14,10 @@ __@Merge__ Annotation은 비순차 Parsing 방법에서 Merge Cell 정보를 표
 public class Person extends BaseAuditEntity{
     @ExcelColumn(headerName = "이름")
     private String name;
+
     @Merge(headerName = "전화번호")
     private Phone phone;
+
     @ExcelEmbedded
     private Address address;
 }
@@ -27,6 +29,7 @@ public class Person extends BaseAuditEntity{
 public class Phone {
     @ExcelColumn(headerName = "집전화번호")
     private String telPhone;
+
     @ExcelColumn(headerName = "휴대전화번호")
     private String cellPhone;
 }
