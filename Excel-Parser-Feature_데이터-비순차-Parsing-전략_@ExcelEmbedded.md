@@ -24,8 +24,10 @@ public class Person extends BaseAuditEntity{
     @ExcelColumn(headerName = "이름")
     private String name;
     private String sex;
+
     @ExcelColumn(headerName = "나이")
     private Integer age;
+
     @ExcelEmbedded
     private Address address;
 }
@@ -37,8 +39,10 @@ public class Person extends BaseAuditEntity{
 public class Address {
     @ExcelColumn(headerName = "시/도")
     private String city;
+
     @ExcelColumn(headerName = "도로명")
     private String street;
+
     @ExcelColumn(headerName = "우편번호")
     private String zipCode;
 }
