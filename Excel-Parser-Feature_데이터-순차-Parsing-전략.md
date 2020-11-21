@@ -90,4 +90,4 @@ public class BaseAuditEntity {
 
 <br />
 
-추천하는 방법은 Merge Cell이 존재하는 Excel File을 처리하는 Entity는 순차 Parsing 전략이 아닌 __비순차 Parsing__ 전략을 사용하고, 모든 헤더에 __index__를 지정하는 방법입니다.
+추천하는 방법은 Merge Cell이 존재하는 Excel File을 처리하는 Entity는 순차 Parsing 전략이 아닌 __비순차 Parsing__ 전략을 사용하고, 모든 헤더에 __index__ 값을 지정하는 방법입니다.
