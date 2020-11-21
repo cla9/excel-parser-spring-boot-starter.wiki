@@ -79,12 +79,13 @@ public class BaseAuditEntity {
 
 만약 읽기 전략이 SAX 방식이라면, Header 정보가 없는 상황에서 Merge Cell을 읽기 위해서는 2번의 Parsing 과정이 필요합니다.
 그 이유는, XML Reader가 데이터를 읽을 때 위에서부터 순차적으로 Scan을 진행합니다. 이때 Merge Cell 정보는 Data 영역보다 나중에 위치했기 때문에 모든 데이터가 Parsing 되어야지만 Merge Cell 정보를 알 수 있습니다. 
+> WorkBook 방식은 전체 데이터를 로딩한 다음에 Pull하는 방식이므로 1번만 Parsing 합니다.
 
 <br />
 
 
 그에따라 Merge Cell 정보를 알기 위해 2번의 Parsing 과정이 필요합니다.
-> WorkBook 방식은 전체 데이터를 로딩한 다음에 Pull하는 방식이므로 1번만 Parsing 합니다.
+
 
 1. Merge Cell정보 추출
 2. 데이터 Parsing
