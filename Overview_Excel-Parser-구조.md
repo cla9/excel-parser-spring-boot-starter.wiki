@@ -84,3 +84,29 @@ public class ExceptionRow<T> {
 
 만약 이 과정에서 Exception이 발생하거나 유효성 검증에 실패하게 되는 경우, Steraming 방식에서는 이를 Error Callback으로 리턴하고, Collection 방식에서는 Errors 객채에 실패 메시지와 Row 데이터를 적재합니다.
 
+## 지원 타입
+
+<br />
+
+Primitive(Wrapper) 타입이나, String 그리고 JSR310 관련 타입(LocalDate, LocalTime, LocalDateTime, ZonedDateTime, OffsetDateTime, OffsetTime)을 지원합니다.
+날짜 관련 타입의 경우에는 __@DateTimeFormat__ Annotation이 반드시 필요합니다.
+
+
+```java
+public class BaseAuditEntity {
+    @ExcelColumn(headerName = "생성자")
+    private String creator;
+
+    @ExcelColumn(headerName = "생성일자")
+    @DateTimeFormat(pattern = "yyyyMMdd")
+    private LocalDate createdAt;
+   
+    @ExcelColumn(headerName = "수정자")
+    private String updater;
+
+    @ExcelColumn(headerName = "수정일자")
+    @DateTimeFormat(pattern = "yyyyMMdd")
+    private LocalDate updatedAt;
+}
+
+```
