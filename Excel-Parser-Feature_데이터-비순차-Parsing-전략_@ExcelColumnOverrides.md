@@ -1,5 +1,5 @@
 JPA의 @AttributeOverrides와 동일한 기능을 제공하는 Annotation입니다.
-__@ExcelEmbedded__, @Merge 타입 객체내 선언된 __@ExcelColumn__ 이나 상속받은 값의 속성을 변경할 때 사용됩니다.
+__@ExcelEmbedded__, __@Merge__ 타입 객체내 선언된 __@ExcelColumn__ 이나 상속받은 값의 속성을 변경할 때 사용됩니다.
 
 <br />
 
