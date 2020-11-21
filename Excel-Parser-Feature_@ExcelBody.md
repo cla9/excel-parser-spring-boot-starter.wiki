@@ -93,7 +93,7 @@ public class Person {
     private String name;
 
     @ExcelColumn(headerName = "CODE02")
-    private String sex;
+    private String gender;
 
     @ExcelColumn(headerName = "CODE03")
     private Integer age;
