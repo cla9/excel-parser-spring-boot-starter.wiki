@@ -52,4 +52,4 @@ public class Person extends BaseAuditEntity{
 
 <br />
 
-__@ExcelColumnOverrides__ Annotation 사용은 __@Merge__, __@ExcelEmbedded__, Parent 객체에서 사용할 수 있습니다.
+__@ExcelColumnOverrides__ Annotation은 __@Merge__, __@ExcelEmbedded__, 부모 객체에 사용할 수 있습니다.
