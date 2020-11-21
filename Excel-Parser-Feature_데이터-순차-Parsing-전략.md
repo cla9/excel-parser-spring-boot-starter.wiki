@@ -22,7 +22,7 @@ __@ExcelBody__ Annotation을 제외하고, __@ExcelColumn__, __@Merge__, __@Exce
 @ExcelBody(dataRowPos = 2)
 public class Person extends BaseAuditEntity{
     private String name;
-    private String sex;
+    private String gender;
     private Integer age;
     private Address address;
 }
