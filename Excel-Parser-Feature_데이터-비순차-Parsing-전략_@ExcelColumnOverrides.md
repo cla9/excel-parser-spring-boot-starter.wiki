@@ -13,11 +13,14 @@ __@ExcelEmbedded, @Merge 타입 객체내 선언된 __@ExcelColumn__ 이나 상�
 public class BaseAuditEntity {
     @ExcelColumn(headerName = "생성자")
     private String creator;
+
     @ExcelColumn(headerName = "생성일자")
     @DateTimeFormat(pattern = "yyyyMMdd")
     private LocalDate createdAt;
+
     @ExcelColumn(headerName = "수정자")
     private String updater;
+
     @ExcelColumn(headerName = "수정일자")
     @DateTimeFormat(pattern = "yyyyMMdd")
     private LocalDate updatedAt;
@@ -34,8 +37,10 @@ public class BaseAuditEntity {
 public class Person extends BaseAuditEntity{
     @ExcelColumn(headerName = "이름")
     private String name;
+
     @Merge(headerName = "전화번호")
     private Phone phone;
+
     @ExcelEmbedded
     private Address address;
 }
