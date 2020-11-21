@@ -39,9 +39,11 @@ public class Address {
 ```java
 public class BaseAuditEntity {
     private String creator;
-    private String createdAt;
+    @DateTimeFormat(pattern = "yyyyMMdd")
+    private LocalDate createdAt;
     private String updater;
-    private String updatedAt;
+    @DateTimeFormat(pattern = "yyyyMMdd")
+    private LocalDate updatedAt;
 }
 ```
 
