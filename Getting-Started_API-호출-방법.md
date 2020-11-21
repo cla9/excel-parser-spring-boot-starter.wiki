@@ -19,6 +19,21 @@ public class SampleController {
 
 <br />
 
+```java
+@Target(ElementType.PARAMETER)
+@Retention(RetentionPolicy.RUNTIME)
+public @interface ExcelRequestBody {
+    String name() default "file";
+    boolean mergeHeaderCheck() default false;
+}
+```
+
+<br />
+
+__@ExcelRequestBody__ Annotation mergeHeaderCheck 옵션은 Merge Cell이 포함되었을 경우 Merge Cell을 구하는 Parsing을 한번 더 수행할 것을 요청합니다.
+
+<br />
+
 방법2. Collection 방식(ExcelTemplate Bean으로 추출)
 ```java
 @RestController
