@@ -50,6 +50,7 @@ public interface Reader<T> {
 ```
 
 Excel Parser에서는 위와 같은 기본 스펙을 기반으로 다음과 같이 동작합니다.
+위 API에서 forceMergedHeaderRefresh 관련 설명은 [Merge Header 주의사항](https://github.com/cla9/excel-parser-spring-boot-starter/wiki/Excel-Parser-Feature_%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%9C%EC%B0%A8-Parsing-%EC%A0%84%EB%9E%B5#merge-header-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD)을 참고하시기 바랍니다.
 
 <br />
 
