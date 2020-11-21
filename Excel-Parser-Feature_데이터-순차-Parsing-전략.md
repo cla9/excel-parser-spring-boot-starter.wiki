@@ -84,10 +84,13 @@ public class BaseAuditEntity {
 
 
 그에따라 Merge Cell 정보를 알기 위해 2번의 Parsing 과정이 필요합니다.
+> WorkBook 방식은 전체 데이터를 로딩한 다음에 Pull하는 방식이므로 1번만 Parsing 합니다.
 
 1. Merge Cell정보 추출
 2. 데이터 Parsing
 
 <br />
+
+Merge Cell을 구하기 위해서는 ExcelTemplate에서 API 요청 시, forceMergedHeaderRefresh 옵션을 true로 하거나, __@ExcelRequestBody__ Annotation의 mergeHeaderCheck 옵션을 true로 설정하는 방법이 있습니다.
 
 추천하는 방법은 Merge Cell이 존재하는 Excel File을 처리하는 Entity는 순차 Parsing 전략이 아닌 __비순차 Parsing__ 전략을 사용하고, 모든 헤더에 __index__ 값을 지정하는 방법입니다.
