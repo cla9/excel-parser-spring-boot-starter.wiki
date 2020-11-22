@@ -14,6 +14,7 @@
       "Excel-Parser-Feature_@ExcelBody.md",
       "Excel-Parser-Feature_@DateTimeFormat.md",
       "Excel-Parser-Feature_@ExcelConvert.md",
+      "Excel-Parser-Feature_데이터-Validation.md",
       "Excel-Parser-Feature_데이터-순차-Parsing-전략.md",
       "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumn.md",
       "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelEmbedded.md",

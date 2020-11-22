@@ -8,6 +8,7 @@
     * [@ExcelBody](./Excel-Parser-Feature_@ExcelBody)
     * [@DateTimeFormat](./Excel-Parser-Feature_@DateTimeFormat)
     * [@ExcelConvert](./Excel-Parser-Feature_@ExcelConvert)
+    * [데이터 Validation](./Excel-Parser-Feature_데이터-Validation)
     * [데이터 순차 Parsing 전략](./Excel-Parser-Feature_데이터-순차-Parsing-전략)
     * 데이터 비순차 Parsing 전략
       * [@ExcelColumn](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumn)
