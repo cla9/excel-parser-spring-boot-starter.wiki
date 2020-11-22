@@ -38,7 +38,7 @@ __@ExcelConvert__ 기능을 사용하기 위해서는 ExcelColumnConverter inter
 @ExcelBody(dataRowPos = 3, type = ReaderType.SAX,
         headerRowRange = @RowRange(start = 1, end = 2))
 @Getter
-public class SampleDTO {
+public class Person{
     private String name;
 
     @ExcelConvert(converter = GenderConverter.class)
