@@ -3,13 +3,26 @@ API 호출 방법은 크게 3가지로써, Collection 방식으로 결과를 리
 
 <br />
 
+Collection 방법으로 Parsing하면 결과는 ExcelResultSet에 담기게 됩니다.
+
+```java
+public class ExcelResultSet<T> {
+    private final List<T> items;
+    private final List<ExceptionRow<T>> errors;
+```
+
+ExcelResultSet의 구조는 위와 같으며, items에는 Parsing에 성공한 Row가 담기게되고, errors에는 실패한 Row와 실패 메시지 관련 Exception 정보가 담겨있습니다.
+
+
+<br />
+
 방법1. Collection 방식(Controller Parameter로 주입)
 
 ```java
 @RestController
 public class SampleController {
     @PostMapping(value = "/form", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
-    public ResponseEntity<ExcelResultSet<SampleDTO>> getExcelResult(@ExcelRequestBody ExcelResultSet<SampleDTO> resultSet) {
+    public ResponseEntity<ExcelResultSet<Person>> getExcelResult(@ExcelRequestBody ExcelResultSet<Person> resultSet) {
         //TODO your code
         return ResponseEntity.ok(resultSet);
     }
@@ -45,8 +58,8 @@ public class SampleController {
     }
 
     @PostMapping(value = "/form", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
-    public ResponseEntity<ExcelResultSet<SampleDTO>> getExcelResult(@RequestParam("file") MultipartFile file) {
-        final ExcelResultSet<SampleDTO> resultSet = excelTemplate.createResultSet(SampleDTO.class, file);
+    public ResponseEntity<ExcelResultSet<Person>> getExcelResult(@RequestParam("file") MultipartFile file) {
+        final ExcelResultSet<Person> resultSet = excelTemplate.createResultSet(Person.class, file);
         //TODO your code
         return ResponseEntity.ok(resultSet);
     }
@@ -73,7 +86,7 @@ public class SampleController {
 
     @PostMapping(value = "/form", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public ResponseEntity<Void> getExcelResult(@RequestParam("file") MultipartFile file) {
-        excelTemplate.parse(SampleDTO.class, file, sampleDTO -> {
+        excelTemplate.parse(Person.class, file, person-> {
             //On Success Callback
         }, error -> {
             //On Failure Callback
