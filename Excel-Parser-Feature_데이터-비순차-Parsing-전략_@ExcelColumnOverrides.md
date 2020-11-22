@@ -14,14 +14,14 @@ public class BaseAuditEntity {
     @ExcelColumn(headerName = "생성자")
     private String creator;
 
-    @ExcelColumn(headerName = "생성일자")
+    @ExcelColumn(headerName = "생성일")
     @DateTimeFormat(pattern = "yyyyMMdd")
     private LocalDate createdAt;
 
     @ExcelColumn(headerName = "수정자")
     private String updater;
 
-    @ExcelColumn(headerName = "수정일자")
+    @ExcelColumn(headerName = "수정일")
     @DateTimeFormat(pattern = "yyyyMMdd")
     private LocalDate updatedAt;
 }
