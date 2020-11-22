@@ -6,7 +6,7 @@
 
 ## @ExcelMetaCachePut
 
-[Excel Parser 구조](https://github.com/cla9/excel-parser-spring-boot-starter/wiki/Overview_Excel-Parser-%EA%B5%AC%EC%A1%B0)에서 Pre-validation 기능이 활성화 (Default : true)되어있으면, Entity 유효성 검증을 실시합니다. 이때 Parsing 과정에서 Metadata를 생성하게 되는데, __@ExcelMetaCachePut__ ANnotation이 명시되어있으면, Cache에 저장하고, 나중에 Excel 파일을 Parsing할 때, 추가로 Entity 분석 작업을 하지 않고, Cache에 있는 Metadata를 활용하여 작업합니다.
+[Excel Parser 구조](https://github.com/cla9/excel-parser-spring-boot-starter/wiki/Overview_Excel-Parser-%EA%B5%AC%EC%A1%B0)에서 Pre-validation 기능이 활성화 (Default : true)되어있으면, Entity 유효성 검증을 실시합니다. 이때 Parsing 과정에서 Metadata를 생성하게 되는데, __@ExcelMetaCachePut__ Annotation이 명시되어있으면, Cache에 저장하고, 나중에 Excel 파일을 Parsing할 때, 추가로 Entity 분석 작업을 하지 않고, Cache에 있는 Metadata를 활용하여 작업합니다.
 
 <br />
 
