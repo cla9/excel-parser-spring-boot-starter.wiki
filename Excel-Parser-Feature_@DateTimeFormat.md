@@ -12,7 +12,7 @@ Excel Parser에서는 날짜와 관련해서 6개 Type을 적용할 수 있으�
 <br />
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/30213675/99890409-2f034680-2ca2-11eb-9713-fde93c8eee02.png" />
+  <img src="https://user-images.githubusercontent.com/30213675/99890516-72aa8000-2ca3-11eb-845c-d080b6692bbf.png" />
 </p>
 
 <br />
