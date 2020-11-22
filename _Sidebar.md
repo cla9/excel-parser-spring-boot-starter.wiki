@@ -6,13 +6,14 @@
     * [API 호출 방법](./Getting-Started_API-호출-방법)
   * Excel Parser Feature
     * [@ExcelBody](./Excel-Parser-Feature_@ExcelBody)
+    * [@DateTimeFormat](./Excel-Parser-Feature_@DateTimeFormat)
+    * [@ExcelConvert](./Excel-Parser-Feature_@ExcelConvert)
     * [데이터 순차 Parsing 전략](./Excel-Parser-Feature_데이터-순차-Parsing-전략)
     * 데이터 비순차 Parsing 전략
       * [@ExcelColumn](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumn)
       * [@ExcelEmbedded](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelEmbedded)
       * [@Merge](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@Merge)
       * [@ExcelColumnOverrides](./Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumnOverrides)
-    * [@ExcelConvert](./Excel-Parser-Feature_@ExcelConvert)
   * [Tuning](./Tuning)
 
 

@@ -12,13 +12,14 @@
       "Getting-Started_Library-기본-설정.md",
       "Getting-Started_API-호출-방법.md",
       "Excel-Parser-Feature_@ExcelBody.md",
+      "Excel-Parser-Feature_@DateTimeFormat.md",
+      "Excel-Parser-Feature_@ExcelConvert.md",
       "Excel-Parser-Feature_데이터-순차-Parsing-전략.md",
       "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumn.md",
       "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelEmbedded.md",
       "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@Merge.md",
       "Excel-Parser-Feature_데이터-비순차-Parsing-전략_@ExcelColumnOverrides.md",
-      "Tuning.md",
-      "Excel-Parser-Feature_@ExcelConvert.md"
+      "Tuning.md"
     ]
   },
   "separator": "_",
