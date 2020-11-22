@@ -1,7 +1,7 @@
 __@ExcelConvert__ Annotation은 Excel Column의 값을 변경하여 Property에 주입하고 싶을 때 사용하는 기능으로 JPA의 @Convert 기능과 유사합니다.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/30213675/99890114-61f80b00-2c9f-11eb-924e-b336e0287c6e.png" />
+  <img src="https://user-images.githubusercontent.com/30213675/99890479-19425100-2ca3-11eb-89d9-8ad113f45ccd.png" />
 </p>
 
 <br />
@@ -39,11 +39,8 @@ __@ExcelConvert__ 기능을 사용하기 위해서는 ExcelColumnConverter inter
         headerRowRange = @RowRange(start = 1, end = 2))
 @Getter
 public class SampleDTO {
-    @ExcelColumn(headerName = "이름")
     private String name;
 
-
-    @ExcelColumn(headerName = "성별")
     @ExcelConvert(converter = GenderConverter.class)
     private Gender gender;
 }
