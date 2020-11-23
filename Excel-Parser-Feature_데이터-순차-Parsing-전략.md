@@ -95,3 +95,7 @@ public class BaseAuditEntity {
 Merge Cell을 구하기 위해서는 ExcelTemplate에서 API 요청 시, forceMergedHeaderRefresh 옵션을 true로 하거나, __@ExcelRequestBody__ Annotation의 mergeHeaderCheck 옵션을 true로 설정하는 방법이 있습니다.
 
 추천하는 방법은 Merge Cell이 존재하는 Excel File을 처리하는 Entity는 순차 Parsing 전략이 아닌 __비순차 Parsing__ 전략을 사용하고, 모든 헤더에 __index__ 값을 지정하는 방법입니다.
+
+<br />
+
+비순차 Parsing 전략을 사용하고 __@ExcelColumn__ Annotation에 모두 index가 지정되어있으면, Merge Header를 구하기 위한 Parsing 작업을 하지 않고, Entity Annotation에 기록된 위치를 기반으로 1번만 Parsing 작업합니다.
