@@ -6,7 +6,7 @@ build.gradle
 
 ```groovy
 dependencies {
-    implementation 'com.github.cla9:excel-parser-spring-boot-starter:1.2.0'
+    implementation 'com.github.cla9:excel-parser-spring-boot-starter:1.2.1'
 }
 ```
 
@@ -18,7 +18,7 @@ pom.xml
 <dependency>
   <groupId>com.github.cla9</groupId>
   <artifactId>excel-parser-spring-boot-starter</artifactId>
-  <version>1.2.0</version>
+  <version>1.2.1</version>
 </dependency>
 ```
 <br />
