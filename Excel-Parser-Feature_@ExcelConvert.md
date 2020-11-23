@@ -35,8 +35,7 @@ __@ExcelConvert__ 기능을 사용하기 위해서는 ExcelColumnConverter inter
 <br />
 
 ```java
-@ExcelBody(dataRowPos = 3, type = ReaderType.SAX,
-        headerRowRange = @RowRange(start = 1, end = 2))
+@ExcelBody(dataRowPos = 3, type = ReaderType.SAX)
 @Getter
 public class Person{
     private String name;
