@@ -7,7 +7,7 @@ Excel Parser에서는 날짜와 관련해서 6개 Type을 적용할 수 있으�
 - OffsetDateTime
 - OffsetTime
 
-이는 java.time (JSR-310) 관련 데이터 타입 목록입니다. 이때, Excel File의 날짜 Format은 File 별로 상이하기 때문에, 날짜 Type에 값을 주입받기 위해서는 Format 변환이 필요합니다. 따라서 Spring에서 제공하는 @DateTimeFormat을 사용하여 형을 지정해야하며, 그렇지 않을 경우 Exception이 발생합니다.
+이는 java.time (JSR-310) 관련 데이터 타입 목록입니다. 이때, Excel File의 날짜 Format은 File 별로 상이하기 때문에, 날짜 Type에 값을 주입받기 위해서는 Format 변환이 필요합니다. 따라서 Spring에서 제공하는 __@DateTimeFormat__ Annotation 을 사용하여 형을 지정해야하며, 그렇지 않을 경우 Exception이 발생합니다.
 
 <br />
 
