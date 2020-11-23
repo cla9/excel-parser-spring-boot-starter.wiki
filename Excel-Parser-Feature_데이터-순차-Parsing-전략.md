@@ -52,7 +52,7 @@ public class BaseAuditEntity {
 <br />
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/30213675/99797206-26135780-2b72-11eb-9cf0-907912e3ec7f.png" />
+  <img src="https://user-images.githubusercontent.com/30213675/99959875-29574f00-2dcf-11eb-97b5-9fc88c70cf21.png" />
 </p>
 
 <br />
