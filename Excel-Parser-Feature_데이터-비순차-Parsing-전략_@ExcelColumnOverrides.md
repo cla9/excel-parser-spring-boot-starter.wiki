@@ -29,7 +29,7 @@ public class BaseAuditEntity {
 <br />
 
 ```java
-@ExcelBody(dataRowPos = 2)
+@ExcelBody(dataRowPos = 3)
 @ExcelColumnOverrides({
         @ExcelColumnOverride(headerName = "생성일", index = 8, column = @ExcelColumn(headerName = "생성일자")),
         @ExcelColumnOverride(headerName = "수정일", index = 10, column = @ExcelColumn(headerName = "수정일자"))
