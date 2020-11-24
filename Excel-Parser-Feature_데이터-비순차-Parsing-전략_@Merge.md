@@ -10,7 +10,7 @@ __@Merge__ Annotation은 비순차 Parsing 방법에서 Merge Cell 정보를 표
 <br />
 
 ```java
-@ExcelBody(dataRowPos = 2)
+@ExcelBody(dataRowPos = 3)
 public class Person extends BaseAuditEntity{
     @ExcelColumn(headerName = "이름")
     private String name;
