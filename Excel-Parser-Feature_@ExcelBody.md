@@ -17,6 +17,12 @@ public @interface ExcelBody {
 
 <br />
 
+## sheetName
+
+특정 sheet를 파싱하고자 할때 sheet 명을 입력합니다.
+
+<br />
+
 
 ## dataRowPos
 
