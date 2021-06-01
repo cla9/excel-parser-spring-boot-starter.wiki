@@ -5,6 +5,7 @@ ExcelBody Annotation은 Excel Parser를 사용하기 위해서는 필수적으�
 @Target(ElementType.TYPE)
 @Retention(RetentionPolicy.RUNTIME)
 public @interface ExcelBody {
+    String sheetName() default "";
     int dataRowPos() default UNDECIDED;
     int headerRowPos() default UNDECIDED;
     RowRange[] headerRowRange() default {};
